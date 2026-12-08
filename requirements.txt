@@ -9,4 +9,4 @@ plotly==6.9.0
 msal==1.39.0
 requests==2.34.2
 python-dotenv==1.2.4
-gunicorn==23.0.0
+gunicorn==27.0.1
